@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Health - Smart Nutrition</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="bg-glow-1"></div>
+    <div class="bg-glow-2"></div>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-leaf"></i> Aura
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="active"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+                <li><a href="#"><i class="fa-solid fa-chart-pie"></i> Analytics</a></li>
+                <li><a href="#"><i class="fa-solid fa-utensils"></i> Meal Plan</a></li>
+                <li><a href="#"><i class="fa-solid fa-bullseye"></i> Goals</a></li>
+                <li><a href="#"><i class="fa-solid fa-gear"></i> Settings</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <div class="greeting">
+                    <h1 id="dynamic-greeting">Good Evening, Alex!</h1>
+                    <p>You're on track to hit your protein goal today.</p>
+                </div>
+                <div class="user-profile">
+                    <div style="position: relative;">
+                        <i class="fa-solid fa-bell" style="font-size: 20px; color: var(--text-secondary); cursor: pointer;"></i>
+                        <span style="position: absolute; top: -2px; right: -2px; width: 8px; height: 8px; background: var(--accent-green); border-radius: 50%;"></span>
+                    </div>
+                    <!-- Placeholder avatar -->
+                    <img src="https://i.pravatar.cc/150?img=11" alt="User Avatar">
+                </div>
+            </header>
+
+            <section class="insight-card">
+                <div class="insight-text">
+                    <h2><i class="fa-solid fa-bolt" style="color: var(--accent-green);"></i> Post-Workout Recovery Window</h2>
+                    <p>Since you just finished a heavy lifting session 20 mins ago, your body needs fast-absorbing protein. We recommend a protein-rich meal right now to maximize muscle synthesis.</p>
+                </div>
+                <button class="action-btn">View Suggestions</button>
+            </section>
+
+            <section class="stats-section">
+                <!-- Calories -->
+                <div class="stat-card">
+                    <h3>Calories</h3>
+                    <svg viewBox="0 0 36 36" class="circular-chart">
+                        <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <path class="circle cal-circle" id="cal-circle" stroke-dasharray="0 100" stroke-dashoffset="0" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <text x="18" y="20.35" class="percentage">75%</text>
+                    </svg>
+                    <p style="margin-top: 10px; font-size: 12px; color: var(--text-secondary);">1850 / 2400 kcal</p>
+                </div>
+                <!-- Protein -->
+                <div class="stat-card">
+                    <h3>Protein</h3>
+                    <svg viewBox="0 0 36 36" class="circular-chart">
+                        <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <path class="circle pro-circle" id="pro-circle" stroke-dasharray="0 100" stroke-dashoffset="0" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <text x="18" y="20.35" class="percentage">60%</text>
+                    </svg>
+                    <p style="margin-top: 10px; font-size: 12px; color: var(--text-secondary);">90 / 150g</p>
+                </div>
+                <!-- Carbs -->
+                <div class="stat-card">
+                    <h3>Carbs</h3>
+                    <svg viewBox="0 0 36 36" class="circular-chart">
+                        <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <path class="circle car-circle" id="car-circle" stroke-dasharray="0 100" stroke-dashoffset="0" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <text x="18" y="20.35" class="percentage">45%</text>
+                    </svg>
+                    <p style="margin-top: 10px; font-size: 12px; color: var(--text-secondary);">112 / 250g</p>
+                </div>
+                <!-- Fat -->
+                <div class="stat-card">
+                    <h3>Fat</h3>
+                    <svg viewBox="0 0 36 36" class="circular-chart">
+                        <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <path class="circle fat-circle" id="fat-circle" stroke-dasharray="0 100" stroke-dashoffset="0" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                        <text x="18" y="20.35" class="percentage">80%</text>
+                    </svg>
+                    <p style="margin-top: 10px; font-size: 12px; color: var(--text-secondary);">52 / 65g</p>
+                </div>
+            </section>
+
+            <div class="section-title">
+                <h2>Recommended For You</h2>
+                <a href="#">View All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <section class="meals-grid">
+                <!-- Meal 1 -->
+                <div class="meal-card">
+                    <img src="images/smoothie.png" alt="Protein Smoothie" class="meal-img">
+                    <div class="meal-info">
+                        <h3 class="meal-title">Berry Recovery Smoothie</h3>
+                        <div class="meal-meta">
+                            <span><i class="fa-regular fa-clock"></i> 5 mins</span>
+                            <span>350 kcal</span>
+                        </div>
+                        <div class="meal-tags">
+                            <span class="tag green">High Protein</span>
+                            <span class="tag">Post-Workout</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Meal 2 -->
+                <div class="meal-card">
+                    <img src="images/healthy_bowl.png" alt="Quinoa Bowl" class="meal-img">
+                    <div class="meal-info">
+                        <h3 class="meal-title">Roasted Sweet Potato Quinoa Bowl</h3>
+                        <div class="meal-meta">
+                            <span><i class="fa-regular fa-clock"></i> 20 mins</span>
+                            <span>480 kcal</span>
+                        </div>
+                        <div class="meal-tags">
+                            <span class="tag green">Balanced</span>
+                            <span class="tag">Vegan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add empty card to balance -->
+                <div class="meal-card" style="display: flex; align-items: center; justify-content: center; border: 1px dashed var(--glass-border); background: transparent; min-height: 280px;">
+                    <div style="text-align: center; color: var(--text-secondary);">
+                        <i class="fa-solid fa-plus" style="font-size: 24px; margin-bottom: 10px;"></i>
+                        <p>Log a Custom Meal</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
